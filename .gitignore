@@ -1,0 +1,7 @@
+# Compiled Erlang BEAM files
+ebin/
+*.beam
+erl_crash.dump
+
+# Personal Advent of Code puzzle inputs (AoC asks not to share inputs publicly)
+inputs/
